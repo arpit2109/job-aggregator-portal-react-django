@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Job Aggregator - Search jobs from multiple portals including Indeed India and TimesJobs">
+    <title>Job Aggregator | Find Your Dream Job</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0c0c0c 0%, #1a1a2e 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 600px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .instructions {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: left;
+        }
+
+        .instructions h2 {
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+        }
+
+        .instructions ol {
+            padding-left: 1.5rem;
+        }
+
+        .instructions li {
+            margin-bottom: 0.75rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        code {
+            background: rgba(102, 126, 234, 0.2);
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            color: #667eea;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(102, 126, 234, 0.4);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>💼 Job Aggregator</h1>
+        <p>
+            A Python-powered job scraping tool with React frontend and Django backend.
+            Search jobs from Indeed India and TimesJobs in one place.
+        </p>
+
+        <div class="instructions">
+            <h2>🚀 Getting Started</h2>
+            <ol>
+                <li>
+                    <strong>Start Backend:</strong><br>
+                    <code>cd backend && pip install -r requirements.txt</code><br>
+                    <code>python manage.py migrate && python manage.py runserver</code>
+                </li>
+                <li>
+                    <strong>Start Frontend:</strong><br>
+                    <code>cd frontend && npm install && npm run dev</code>
+                </li>
+                <li>
+                    <strong>Open App:</strong><br>
+                    Visit <code>http://localhost:3000</code>
+                </li>
+            </ol>
+        </div>
+
+        <a href="http://localhost:3000" class="btn">Open Application →</a>
+    </div>
+</body>
+
+</html>
